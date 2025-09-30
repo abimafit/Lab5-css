@@ -1,0 +1,100 @@
+/* Creado por [Abimael Delgado] - [30/09/2025] */
+/*2. Selector de Etiqueta y Comentarios:*/
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+/*Selector de ID:*/
+#encabezado-principal {
+    background-color: #0e85e6;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 40px;
+}
+
+/*Parte 2: El Modelo de Caja (Box Model)
+1. Clases y Propiedades de Caja:*/
+.tarjeta-destino {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 20px auto;
+    padding: 16px;
+    width: 200%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+    float: left;
+    margin-right: 15px;
+}
+/*2. Posicionamiento Relativo y Absoluto*/
+.tarjeta-destino img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    width: 200px;
+    float: left;
+    margin-right: 15px;
+}
+
+/*Parte 3: Tipografía y Selectores Avanzados
+1. Estilizando Texto Específico:*/
+.destacado {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.etiqueta-nuevo {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 3px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 12px;
+}
+
+/*2. Pseudo-clases para interactividad:*/
+/*3. Posicionamiento Fijo:*/
+.menu-navegacion {
+    background-color: #17c423;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    position: fixed;
+    text-decoration: none;
+}
+.menu-navegacion a {
+    text-decoration: none;
+}
+.menu-navegacion a:hover {
+    color: white;
+}
+
+/*Parte 5: Introducción al Diseño Adaptable (Responsive)
+1. Imágenes Flexibles:*/
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* Estilos para pantallas pequeñas (móviles) */
+@media (max-width: 600px) {
+ /* Aquí van tus reglas */
+ h1{
+    font-size: 24px;
+ }
+    .tarjeta-destino {
+        width: 100%;
+        padding: 10px;
+        margin-right: 10px 0;
+    }
+}
+
+/* Fin del archivo styles.css */
